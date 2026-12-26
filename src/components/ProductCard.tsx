@@ -93,16 +93,16 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onSelectProdu
           aria-label={`View full details for ${product.name}`}
         >
           <Info className="w-3.5 h-3.5 shrink-0" />
-          <span className="truncate">View Details</span>
+          <span className="whitespace-nowrap">View Details</span>
         </button>
         <a
-          href={`https://wa.me/917984011992?text=${encodeURIComponent(`Hello PETSHOP! I want to order: ${product.name}. Please share price and availability.`)}`}
+          href={`https://wa.me/918866377514?text=${encodeURIComponent(`Hello PETSHOP! I want to order: ${product.name}. Please share price and availability.`)}`}
           target="_blank"
           rel="noopener noreferrer"
           className="py-2.5 px-3 rounded-xl bg-[#25D366] hover:bg-[#1DA851] text-white font-bold text-xs uppercase tracking-wider transition-all duration-200 shadow-md flex items-center justify-center gap-1.5 cursor-pointer active:scale-95"
           aria-label={`Order ${product.name} on WhatsApp`}
         >
-          <span className="truncate">WhatsApp Order</span>
+          <span className="whitespace-nowrap">Order Now</span>
         </a>
       </div>
 

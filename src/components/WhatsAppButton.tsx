@@ -76,7 +76,7 @@ export const WhatsAppButton: React.FC = () => {
 
       {/* FLOATING WHATSAPP BUTTON */}
       <a
-        href="https://wa.me/917984011992"
+        href="https://wa.me/918866377514"
         target="_blank"
         rel="noopener noreferrer"
         onClick={handleClick}

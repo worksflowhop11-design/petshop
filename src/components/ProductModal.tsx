@@ -145,7 +145,7 @@ export const ProductModal: React.FC<ProductModalProps> = ({ product, onClose }) 
         {/* MODAL FOOTER */}
         <div className="mt-8 pt-4 border-t border-[#FFE8A3] flex flex-wrap justify-end gap-3">
           <a
-            href={`https://wa.me/917984011992?text=${encodeURIComponent(`Hello PETSHOP! I want to order: ${product.name}. Please share price and availability.`)}`}
+            href={`https://wa.me/918866377514?text=${encodeURIComponent(`Hello PETSHOP! I want to order: ${product.name}. Please share price and availability.`)}`}
             target="_blank"
             rel="noopener noreferrer"
             className="px-6 py-2.5 rounded-full bg-[#25D366] text-white font-bold text-sm hover:bg-[#1DA851] transition-colors"
