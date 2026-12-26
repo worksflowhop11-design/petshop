@@ -61,7 +61,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               {/* INSTAGRAM */}
               <div className="group relative inline-flex items-center">
                 <a
-                  href="https://youtube.com/shorts/OVjJlHBP3sE?si=rEY35H-7Yg8DCqNY"
+                  href="#"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Visit PETSHOP Instagram"
@@ -80,7 +80,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               {/* FACEBOOK */}
               <div className="group relative inline-flex items-center">
                 <a
-                  href="https://youtube.com/shorts/Fr-8_D4Ip2o?si=A2dYNIYDlMYxpXFN"
+                  href="#"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Visit PETSHOP Facebook"
@@ -99,7 +99,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               {/* YOUTUBE */}
               <div className="group relative inline-flex items-center">
                 <a
-                  href="https://www.youtube.com/watch?v=AV94qMpz-Gs"
+                  href="#"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Visit PETSHOP YouTube"

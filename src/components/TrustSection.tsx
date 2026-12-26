@@ -54,8 +54,8 @@ export const TrustSection: React.FC = () => {
         frameId = requestAnimationFrame(step);
       } else {
         // Final value upon completion
-        setDisplayCount1('1 Million+');
-        setDisplayCount2('1 Million+');
+        setDisplayCount1('100K+');
+        setDisplayCount2('100K+');
       }
     };
 
@@ -74,7 +74,7 @@ export const TrustSection: React.FC = () => {
         {/* 3 STATISTIC CARDS ROW */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 mb-16">
           
-          {/* CARD 1: 1 Million+ Products Sold */}
+          {/* CARD 1: 100K+ Products Sold */}
           <div
             className={`bg-[#1E4DB7]/95 backdrop-blur-sm border border-white/10 rounded-[16px] p-8 md:p-10 text-white shadow-xl shadow-[#1E4DB7]/20 hover:-translate-y-2 hover:shadow-2xl hover:shadow-[#1E4DB7]/30 transition-all duration-300 flex flex-col items-center text-center group relative overflow-hidden ${
               isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
@@ -97,7 +97,7 @@ export const TrustSection: React.FC = () => {
             </p>
           </div>
 
-          {/* CARD 2: 1 Million+ Happy Pet Parents */}
+          {/* CARD 2: 100K+ Happy Pet Parents */}
           <div
             className={`bg-[#1E4DB7]/95 backdrop-blur-sm border border-white/10 rounded-[16px] p-8 md:p-10 text-white shadow-xl shadow-[#1E4DB7]/20 hover:-translate-y-2 hover:shadow-2xl hover:shadow-[#1E4DB7]/30 transition-all duration-300 flex flex-col items-center text-center group relative overflow-hidden ${
               isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
@@ -156,10 +156,10 @@ export const TrustSection: React.FC = () => {
 
           <div className="relative z-10 max-w-4xl mx-auto space-y-2">
             <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-black tracking-tight leading-tight text-white font-sans drop-shadow-md">
-              1 Million Products Sold.
+              100K+ Products Sold.
             </h2>
             <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-black tracking-tight leading-tight text-[#FFE8A3] font-sans drop-shadow-md">
-              1 Million Happy Pet Parents.
+              100K+ Happy Pet Parents.
             </h2>
           </div>
         </div>

@@ -1,5 +1,5 @@
 import React from 'react';
-import { Eye, Info } from 'lucide-react';
+import { Info } from 'lucide-react';
 import { ProductItem } from '../types';
 
 interface ProductCardProps {
@@ -57,7 +57,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onSelectProdu
           {/* PRODUCT NAME */}
           <h3
             onClick={() => onSelectProduct(product)}
-            className="text-base sm:text-lg font-black text-[#2B2B2B] group-hover:text-[#D62828] transition-colors leading-snug cursor-pointer line-clamp-1"
+            className="text-base sm:text-lg font-black text-[#2B2B2B] group-hover:text-[#D62828] transition-colors leading-snug cursor-pointer line-clamp-2 min-h-[2.75rem]"
             title={product.name}
           >
             {product.name}
@@ -95,15 +95,15 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onSelectProdu
           <Info className="w-3.5 h-3.5 shrink-0" />
           <span className="truncate">View Details</span>
         </button>
-
-        <button
-          onClick={() => onSelectProduct(product)}
-          className="py-2.5 px-3 rounded-xl bg-[#FFFDF8] hover:bg-[#FFE8A3]/40 border border-[#FFE8A3] text-[#2B2B2B] font-bold text-xs uppercase tracking-wider transition-all duration-200 shadow-xs flex items-center justify-center gap-1.5 cursor-pointer active:scale-95 group/sec"
-          aria-label={`Quick preview for ${product.name}`}
+        <a
+          href={`https://wa.me/917984011992?text=${encodeURIComponent(`Hello PETSHOP! I want to order: ${product.name}. Please share price and availability.`)}`}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="py-2.5 px-3 rounded-xl bg-[#25D366] hover:bg-[#1DA851] text-white font-bold text-xs uppercase tracking-wider transition-all duration-200 shadow-md flex items-center justify-center gap-1.5 cursor-pointer active:scale-95"
+          aria-label={`Order ${product.name} on WhatsApp`}
         >
-          <Eye className="w-3.5 h-3.5 text-[#D62828] group-hover/sec:scale-110 transition-transform shrink-0" />
-          <span className="truncate">Specs</span>
-        </button>
+          <span className="truncate">WhatsApp Order</span>
+        </a>
       </div>
 
     </div>

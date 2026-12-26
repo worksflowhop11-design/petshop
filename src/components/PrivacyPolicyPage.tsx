@@ -327,7 +327,7 @@ export const PrivacyPolicyPage: React.FC<PrivacyPolicyPageProps> = ({
                 1800-270-3585
               </a>
               <p className="text-[11px] text-[#2B2B2B]/60 font-semibold">
-                Mon - Fri: 8:00 AM - 6:00 PM PST
+                Mon - Fri: 10:00 AM - 7:00 PM IST
               </p>
             </div>
 

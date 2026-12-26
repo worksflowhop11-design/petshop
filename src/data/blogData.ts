@@ -22,7 +22,7 @@ export const BLOG_POSTS: BlogPost[] = [
     id: '10-essential-nutrition-tips-healthy-dogs',
     slug: '10-essential-nutrition-tips-for-healthy-dogs',
     category: 'Pet Nutrition',
-    title: '10 Essential Nutrition Tips for Healthy Dogs',
+    title: '4 Essential Nutrition Tips for Healthy Dogs',
     description:
       'Discover veterinarian-approved nutritional principles to support your dog’s immune system, joint longevity, muscle tone, and everyday vitality.',
     image: blogDogNutritionImg,
@@ -71,7 +71,7 @@ export const BLOG_POSTS: BlogPost[] = [
         'Digestive enzymes and probiotics optimize nutrient assimilation.',
       ],
       conclusion:
-        'By applying these 10 core nutritional foundations, you equip your canine companion with lifelong stamina, clean teeth, and boundless playful energy.',
+        'By applying these 4 core nutritional foundations, you equip your canine companion with lifelong stamina, clean teeth, and boundless playful energy.',
     },
   },
   {

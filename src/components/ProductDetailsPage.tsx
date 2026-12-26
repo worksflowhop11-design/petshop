@@ -242,7 +242,7 @@ export const ProductDetailsPage: React.FC<ProductDetailsPageProps> = ({
             {/* Action Buttons: Order via WhatsApp & Public Support */}
             <div className="flex flex-wrap items-center gap-4 pt-4">
               <a
-                href={`https://wa.me/18002703585?text=Hello%20PETSHOP!%20I%20would%20like%20to%20order%20the%20${encodeURIComponent(product.name)}%20(${product.packSize || '3 kg'}).`}
+                href={`https://wa.me/917984011992?text=Hello%20PETSHOP!%20I%20would%20like%20to%20order%20the%20${encodeURIComponent(product.name)}%20(${product.packSize || '3 kg'}).`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex-1 min-w-[200px] py-4 px-6 rounded-full bg-[#EE1630] hover:bg-[#D61429] text-white font-black text-sm uppercase tracking-wider shadow-lg shadow-[#EE1630]/25 transition-all cursor-pointer flex items-center justify-center gap-2 hover:scale-102"

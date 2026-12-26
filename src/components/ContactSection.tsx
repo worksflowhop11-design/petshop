@@ -126,7 +126,7 @@ export const ContactSection: React.FC = () => {
                   </div>
                   <div>
                     <p className="text-xs font-extrabold uppercase text-[#2B2B2B]/60 tracking-wider">Working Hours</p>
-                    <p className="text-sm font-bold text-[#2B2B2B]">Mon - Fri: 8:00 AM - 6:00 PM PST</p>
+                    <p className="text-sm font-bold text-[#2B2B2B]">Mon - Fri: 10:00 AM - 7:00 PM IST</p>
                   </div>
                 </div>
               </div>
@@ -224,7 +224,7 @@ export const ContactSection: React.FC = () => {
                     </label>
                     <input
                       type="tel"
-                      placeholder="+1 (555) 000-0000"
+                      placeholder="+91 98765 43210"
                       value={formData.phone}
                       onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                       className="w-full p-3 rounded-xl border border-[#FFE8A3] bg-white text-sm font-semibold text-[#2B2B2B] focus:outline-none focus:border-[#D62828]"
