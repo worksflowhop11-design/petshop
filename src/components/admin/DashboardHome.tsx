@@ -179,7 +179,7 @@ export const DashboardHome: React.FC<DashboardHomeProps> = ({ onNavigate }) => {
                       {prod.category}
                     </td>
                     <td className="py-3.5 px-4 font-bold text-[#061B3A]">
-                      ${prod.price?.toFixed(2) || '29.99'}
+                      ₹{prod.price?.toLocaleString('en-IN') || '29.99'}
                     </td>
                     <td className="py-3.5 px-4">
                       <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">

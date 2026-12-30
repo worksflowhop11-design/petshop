@@ -387,11 +387,11 @@ export const ProductManagement: React.FC<ProductManagementProps> = ({ onNavigate
                       {/* Price */}
                       <td className="py-3.5 px-4 whitespace-nowrap">
                         <span className="font-bold text-[#061B3A]">
-                          ${p.price ? p.price.toFixed(2) : '29.99'}
+                          ₹{p.price ? p.price.toLocaleString('en-IN') : '29.99'}
                         </span>
                         {p.salePrice && (
                           <span className="block text-[10px] text-slate-400 line-through">
-                            ${p.salePrice.toFixed(2)}
+                            ₹{p.salePrice.toLocaleString('en-IN')}
                           </span>
                         )}
                       </td>

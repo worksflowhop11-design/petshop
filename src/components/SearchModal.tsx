@@ -130,7 +130,7 @@ export const SearchModal: React.FC<SearchModalProps> = ({
                     </div>
                     <div>
                       <span className="text-[10px] font-extrabold text-[#EE1630] uppercase">
-                        {p.petType === 'cat' ? 'For Cats' : p.petType === 'dog' ? 'For Dogs' : p.petTypeLabel || p.petType}
+                        {p.petTypeLabel || p.petType}
                       </span>
                       <h4 className="text-sm font-extrabold text-[#061B3A] group-hover:text-[#EE1630] transition-colors">
                         {p.name}

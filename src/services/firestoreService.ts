@@ -476,7 +476,7 @@ export async function fetchWebsiteContent(): Promise<WebsiteContentSettings> {
       'Give your furry friends the healthiest and most delicious meals made with real meat, natural ingredients, balanced nutrition, and veterinarian-formulated recipes.',
     phone: '1800-270-3585',
     email: 'petshop@gmail.com',
-    whatsappNumber: '+1 (800) 270-3585',
+    whatsappNumber: '+91 88663 77514',
     aboutTitle: 'Crafted with Love, Backed by Science',
     aboutParagraph1:
       'At PETSHOP, we believe every bowl should be filled with nourishing goodness. Our recipes are created with real deboned meat as ingredient #1, fresh farm vegetables, and essential vitamins.',

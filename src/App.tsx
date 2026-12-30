@@ -25,7 +25,6 @@ import { BlogListingPage } from './components/BlogListingPage';
 import { BlogArticlePage } from './components/BlogArticlePage';
 import { ProductItem, BlogPost } from './types';
 import { BLOG_POSTS } from './data/blogData';
-import { PRODUCTS } from './data/petshopData';
 import { trackPageView } from './utils/analytics';
 
 // Firebase & Auth imports
@@ -74,40 +73,12 @@ function AppContent() {
           fetchBlogs(),
           fetchWebsiteContent(),
         ]);
-        // Firestore may store stale/local image paths that break on the live site.
-        // Fall back to the bundled local product image (matched by id or name),
-        // and derive the pet-type label from petType so cat food is never
-        // labelled as dog food.
-        const isUsableImage = (src?: string) =>
-          !!src && /^(https?:|data:|blob:|\/assets\/)/.test(src) && !src.includes('src/assets');
-        const normalized = prods.map((p: any) => {
-          const local = PRODUCTS.find(
-            (lp: any) => lp.id === p.id || lp.name?.toLowerCase() === p.name?.toLowerCase()
-          );
-          return {
-            ...local,
-            ...p,
-            packageImage: isUsableImage(p.packageImage) ? p.packageImage : local?.packageImage || p.packageImage,
-            petImage: isUsableImage(p.petImage) ? p.petImage : local?.petImage || p.petImage,
-            petTypeLabel:
-              p.petType === 'cat'
-                ? 'For Cats'
-                : p.petType === 'dog'
-                  ? 'For Dogs'
-                  : p.petTypeLabel,
-          };
-        });
-        setDynamicProducts(normalized);
+        setDynamicProducts(prods);
         if (blogsData && blogsData.length > 0) {
           const published = blogsData
             .filter((b) => b.isPublished !== false)
             .map(mapAdminBlogToBlogPost);
-          const normalizedBlogs = published.map((b: any) => {
-            const local = BLOG_POSTS.find((lb: any) => lb.slug === b.slug || lb.id === b.id);
-            const usable = b.image && /^(https?:|data:|blob:|\/assets\/)/.test(b.image) && !b.image.includes('src/assets');
-            return { ...b, image: usable ? b.image : local?.image || b.image };
-          });
-          setDynamicBlogs(normalizedBlogs);
+          setDynamicBlogs(published);
         }
         if (content) {
           setWebsiteContent(content);

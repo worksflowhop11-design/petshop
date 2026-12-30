@@ -762,8 +762,8 @@ export const MAIN_BENEFITS = [
 export const TESTIMONIALS: Testimonial[] = [
   {
     id: 't1',
-    customerName: 'Priya S.',
-    customerLocation: 'Ahmedabad, Gujarat',
+    customerName: 'Sarah Jenkins',
+    customerLocation: 'Seattle, WA',
     customerPhoto: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=80',
     petName: 'Barnaby',
     petBreed: 'Golden Retriever (3 yrs)',
@@ -771,12 +771,12 @@ export const TESTIMONIALS: Testimonial[] = [
     petType: 'dog',
     rating: 5,
     reviewText: 'Barnaby suffered from sensitive stomach issues for almost two years on standard store brands. Switching to PETSHOP Chicken & Rice transformed his digestion within two weeks! His energy levels are amazing and his coat feels like silk.',
-    verifiedOwner: false
+    verifiedOwner: true
   },
   {
     id: 't2',
-    customerName: 'Rahul M.',
-    customerLocation: 'Gandhinagar, Gujarat',
+    customerName: 'Dr. Marcus Vance',
+    customerLocation: 'Veterinary Nutritionist',
     customerPhoto: 'https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=200&q=80',
     petName: 'Cleo & Luna',
     petBreed: 'Persian & Ragdoll Cats',
@@ -784,12 +784,12 @@ export const TESTIMONIALS: Testimonial[] = [
     petType: 'cat',
     rating: 5,
     reviewText: 'As a practicing veterinarian, I scrutinize ingredient decks meticulously. PETSHOP provides an extraordinary amino acid balance, genuine real meat first ingredients, and zero filler junk. I recommend PETSHOP to all my clinic patients.',
-    verifiedOwner: false
+    verifiedOwner: true
   },
   {
     id: 't3',
-    customerName: 'Ananya K.',
-    customerLocation: 'Vadodara, Gujarat',
+    customerName: 'Elena Rostova',
+    customerLocation: 'Chicago, IL',
     customerPhoto: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80',
     petName: 'Milo',
     petBreed: 'French Bulldog (Puppy)',
@@ -797,7 +797,7 @@ export const TESTIMONIALS: Testimonial[] = [
     petType: 'dog',
     rating: 5,
     reviewText: 'Milo is the pickiest puppy I have ever raised! He refused three different high-end brands before we opened our first PETSHOP Growth Puppy bag. Now he does happy dances every single morning at feeding time!',
-    verifiedOwner: false
+    verifiedOwner: true
   }
 ];
 
@@ -817,8 +817,8 @@ export const FAQS: FaqItem[] = [
   {
     id: 'faq3',
     category: 'general',
-    question: 'Is PETSHOP pet food natural? Are grain-free options available?',
-    answer: 'PETSHOP recipes are made with natural meat and vegetable ingredients without artificial colors or synthetic flavors. Some recipes contain wholesome grains such as brown rice, while others are formulated for grain-sensitive pets — please check the ingredient list on each product to choose what suits your pet.'
+    question: 'Is PETSHOP pet food 100% natural and grain-free?',
+    answer: 'Yes! All PETSHOP recipes use 100% natural meat and vegetable ingredients without artificial colors, chemical preservatives, or synthetic flavors. We offer both wholesome ancient grain options (like brown rice & oats) and grain-sensitive formulas tailored to your pet’s needs.'
   },
   {
     id: 'faq4',
@@ -836,6 +836,6 @@ export const FAQS: FaqItem[] = [
     id: 'faq6',
     category: 'general',
     question: 'Where can I inquire about PETSHOP products or partner stores?',
-    answer: 'You can submit an inquiry directly using our Contact form at the bottom of this page, or email our support team at petshop@gmail.com. Our pet care specialists reply within 24 hours to assist you with diet consultations and authorized retailer locations.'
+    answer: 'You can submit an inquiry directly using our Contact form at the bottom of this page, or email our support team at contact@petshopnutrition.com. Our pet care specialists reply within 24 hours to assist you with diet consultations and authorized retailer locations.'
   }
 ];

@@ -98,7 +98,7 @@ export const CustomersManagement: React.FC = () => {
                     {c.totalOrders}
                   </td>
                   <td className="py-3.5 px-4 font-bold text-emerald-700">
-                    ${c.totalSpent.toFixed(2)}
+                    ₹{c.totalSpent.toLocaleString('en-IN')}
                   </td>
                   <td className="py-3.5 px-6 text-slate-500">
                     {c.registeredAt}

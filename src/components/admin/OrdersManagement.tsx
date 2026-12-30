@@ -91,7 +91,7 @@ export const OrdersManagement: React.FC = () => {
                     ))}
                   </td>
                   <td className="py-3.5 px-4 font-bold text-[#061B3A]">
-                    ${ord.totalAmount.toFixed(2)}
+                    ₹{ord.totalAmount.toLocaleString('en-IN')}
                   </td>
                   <td className="py-3.5 px-4 text-slate-500">
                     {new Date(ord.createdAt).toLocaleDateString()}

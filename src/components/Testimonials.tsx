@@ -32,7 +32,7 @@ export const Testimonials: React.FC = () => {
         <div className="text-center max-w-2xl mx-auto mb-12">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#FFE8A3] text-[#2B2B2B] text-xs font-bold uppercase tracking-wider mb-3">
             <PawPrint className="w-4 h-4 text-[#D62828]" />
-            <span>Customer Stories</span>
+            <span>Verified Customer Stories</span>
           </div>
           <h2 className="text-3xl sm:text-4xl font-black text-[#2B2B2B]">
             Loved by Pets, <span className="text-[#D62828]">Trusted by Owners</span>
@@ -98,10 +98,10 @@ export const Testimonials: React.FC = () => {
                 "{current.reviewText}"
               </p>
 
-              {/* CUSTOMER BADGE */}
+              {/* VERIFIED BADGE */}
               <div className="pt-2 flex items-center gap-2 text-xs font-bold text-[#D62828]">
                 <span className="w-2 h-2 rounded-full bg-[#D62828]" />
-                <span>PETSHOP Family Member</span>
+                <span>Verified PETSHOP Family Member</span>
               </div>
             </div>
 

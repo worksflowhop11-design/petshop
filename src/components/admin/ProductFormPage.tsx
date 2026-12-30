@@ -420,7 +420,7 @@ export const ProductFormPage: React.FC<ProductFormPageProps> = ({ productId, onN
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             <div>
               <label className="block text-xs font-bold uppercase tracking-wider text-[#061B3A] mb-1.5">
-                Price ($) *
+                Price (₹) *
               </label>
               <input
                 type="number"
@@ -435,7 +435,7 @@ export const ProductFormPage: React.FC<ProductFormPageProps> = ({ productId, onN
 
             <div>
               <label className="block text-xs font-bold uppercase tracking-wider text-[#061B3A] mb-1.5">
-                Sale Price ($)
+                Sale Price (₹)
               </label>
               <input
                 type="number"

@@ -143,16 +143,7 @@ export const ProductModal: React.FC<ProductModalProps> = ({ product, onClose }) 
         </div>
 
         {/* MODAL FOOTER */}
-        <div className="mt-8 pt-4 border-t border-[#FFE8A3] flex flex-wrap justify-end gap-3">
-          <a
-            href={`https://wa.me/918866377514?text=${encodeURIComponent(`Hello PETSHOP! I want to order: ${product.name}. Please share price and availability.`)}`}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="px-6 py-2.5 rounded-full bg-[#25D366] text-white font-bold text-sm hover:bg-[#1DA851] transition-colors"
-            aria-label={`Order ${product.name} on WhatsApp`}
-          >
-            Order on WhatsApp
-          </a>
+        <div className="mt-8 pt-4 border-t border-[#FFE8A3] flex justify-end">
           <button
             onClick={onClose}
             className="px-6 py-2.5 rounded-full bg-[#D62828] text-white font-bold text-sm hover:bg-[#F4C430] hover:text-[#2B2B2B] transition-colors"

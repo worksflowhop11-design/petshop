@@ -145,7 +145,7 @@ export const ProductDetailsPage: React.FC<ProductDetailsPageProps> = ({
 
               {hasDiscount && (
                 <div className="absolute top-4 left-4 px-3 py-1 rounded-full bg-[#EE1630] text-white text-xs font-black shadow-sm">
-                  SAVE ${(product.price! - product.salePrice!).toFixed(2)}
+                  SAVE ₹{(product.price! - product.salePrice!).toLocaleString('en-IN')}
                 </div>
               )}
             </div>
@@ -202,11 +202,11 @@ export const ProductDetailsPage: React.FC<ProductDetailsPageProps> = ({
             {/* Price Row */}
             <div className="flex items-baseline gap-3 pb-2 border-b border-slate-100">
               <span className="text-3xl font-black text-[#EE1630]">
-                ${(product.salePrice || product.price || 29.99).toFixed(2)}
+                ₹{(product.salePrice || product.price || 29.99).toLocaleString('en-IN')}
               </span>
               {hasDiscount && (
                 <span className="text-lg font-bold text-slate-400 line-through">
-                  ${product.price?.toFixed(2)}
+                  ₹{product.price?.toLocaleString('en-IN')}
                 </span>
               )}
               <span className="text-xs font-bold text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-full border border-emerald-200">
