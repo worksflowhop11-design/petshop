@@ -366,7 +366,9 @@ export function mapAdminBlogToBlogPost(b: AdminBlogItem): BlogPost {
     category: (b.category as any) || 'Pet Nutrition',
     title: b.title,
     description: b.excerpt,
-    image: b.imageUrl,
+    image: /^(https?:|data:|blob:)/.test(b.imageUrl || '')
+      ? b.imageUrl
+      : (BLOG_POSTS.find((x) => x.id === b.id || x.slug === b.slug)?.image || BLOG_POSTS[0].image),
     imageAlt: `${b.title} PETSHOP Article`,
     publishDate: b.publishDate || 'Recent',
     readTime: b.readTime || '4 min read',
