@@ -86,6 +86,19 @@ export const getDefaultProducts = (): FirestoreProduct[] => {
   }));
 };
 
+
+// Firestore seed data stored build-time asset URLs (hashed filenames).
+// After a redeploy those hashes change and images break, so remap any
+// non-remote packageImage to the current bundled asset for that product.
+export function normalizeProductImage(prod: FirestoreProduct): FirestoreProduct {
+  const img = prod.packageImage || '';
+  if (/^(https?:|data:|blob:)/.test(img)) return prod;
+  const match =
+    PRODUCTS.find((p) => p.id === prod.id) ||
+    PRODUCTS.find((p) => p.name.toLowerCase() === (prod.name || '').toLowerCase());
+  return { ...prod, packageImage: match ? match.packageImage : PRODUCTS[0].packageImage };
+}
+
 export async function fetchProducts(onlyPublished: boolean = false): Promise<FirestoreProduct[]> {
   try {
     const colRef = collection(db, 'products');
@@ -110,7 +123,7 @@ export async function fetchProducts(onlyPublished: boolean = false): Promise<Fir
           await seedDefaultProducts();
           const newSnap = await getDocs(colRef);
           if (!newSnap.empty) {
-            return newSnap.docs.map((d) => ({ id: d.id, ...d.data() } as FirestoreProduct));
+            return newSnap.docs.map((d) => normalizeProductImage({ id: d.id, ...d.data() } as FirestoreProduct));
           }
         } catch {
           // If seeding fails due to permissions, return static products smoothly
@@ -120,7 +133,7 @@ export async function fetchProducts(onlyPublished: boolean = false): Promise<Fir
       return onlyPublished ? defaults.filter((p) => p.isActive !== false) : defaults;
     }
 
-    return snapshot.docs.map((d) => ({ id: d.id, ...d.data() } as FirestoreProduct));
+    return snapshot.docs.map((d) => normalizeProductImage({ id: d.id, ...d.data() } as FirestoreProduct));
   } catch (err) {
     console.warn('Failed to fetch from Firestore, falling back to static PRODUCTS:', err);
     const defaults = getDefaultProducts();
@@ -133,7 +146,7 @@ export async function fetchProductById(productId: string): Promise<FirestoreProd
     const docRef = doc(db, 'products', productId);
     const snap = await getDoc(docRef);
     if (snap.exists()) {
-      return { id: snap.id, ...snap.data() } as FirestoreProduct;
+      return normalizeProductImage({ id: snap.id, ...snap.data() } as FirestoreProduct);
     }
   } catch (err) {
     console.warn(`Error fetching product ${productId}:`, err);

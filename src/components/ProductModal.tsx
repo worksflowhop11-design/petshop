@@ -73,7 +73,7 @@ export const ProductModal: React.FC<ProductModalProps> = ({ product, onClose }) 
               <span>Natural Ingredients Deck</span>
             </h4>
             <div className="flex flex-wrap gap-2">
-              {product.ingredients.map((ing, idx) => (
+              {(product.ingredients || []).map((ing, idx) => (
                 <span
                   key={idx}
                   className="px-3 py-1.5 rounded-full bg-white border border-[#FFE8A3] text-xs font-semibold text-[#2B2B2B] shadow-xs"
@@ -91,7 +91,7 @@ export const ProductModal: React.FC<ProductModalProps> = ({ product, onClose }) 
               <span>Guaranteed Nutritional Analysis</span>
             </h4>
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
-              {product.guaranteedAnalysis.map((item, idx) => (
+              {(product.guaranteedAnalysis || []).map((item, idx) => (
                 <div key={idx} className="p-3 rounded-xl bg-white border border-[#FFE8A3]">
                   <p className="text-[11px] font-semibold text-[#2B2B2B]/60">{item.label}</p>
                   <p className="text-sm font-extrabold text-[#D62828]">{item.value}</p>
@@ -116,7 +116,7 @@ export const ProductModal: React.FC<ProductModalProps> = ({ product, onClose }) 
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-[#FFE8A3]/30">
-                  {product.feedingGuideGrams.map((row, idx) => (
+                  {(product.feedingGuideGrams || []).map((row, idx) => (
                     <tr key={idx} className="hover:bg-[#FFFDF8]">
                       <td className="p-3 font-medium text-[#2B2B2B]">{row.weightRange}</td>
                       <td className="p-3 font-extrabold text-[#D62828]">{row.dailyGrams}</td>
@@ -132,7 +132,7 @@ export const ProductModal: React.FC<ProductModalProps> = ({ product, onClose }) 
           <div>
             <h4 className="text-base font-bold text-[#2B2B2B] mb-2">Key Health Benefits</h4>
             <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-              {product.benefits.map((b, idx) => (
+              {(product.benefits || []).map((b, idx) => (
                 <li key={idx} className="flex items-center gap-2 text-xs font-semibold text-[#2B2B2B]">
                   <CheckCircle className="w-4 h-4 text-[#D62828] shrink-0" />
                   <span>{b}</span>
